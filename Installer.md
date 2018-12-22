@@ -26,3 +26,6 @@ Use the application folder icon in three places. 1-Icon property of the setup pr
 In properties window of the setup project, fill all the relevant information about the company, author, description etc., 
 
 Change the application folder path if desired in the properties window of the Application files section (example you can change it to [ProgramFilesFolder]\[ProductName])
+
+### Conventions for versioning software
+https://stackoverflow.com/questions/3826580/what-rules-does-software-version-numbering-follow
